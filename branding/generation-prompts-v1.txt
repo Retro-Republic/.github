@@ -1,0 +1,14 @@
+The Retro Republic — logo concept v1
+Generated with the built-in image_gen tool.
+
+PRIMARY LOGO PROMPT
+Use case: logo-brand.
+Asset type: primary logo for a GitHub organisation named "The Retro Republic", a community making open-source reimplementations of classic PC and retro games.
+Create one polished, original square logo. A bold, compact emblem built around a cleverly interlocking double-R monogram, using crisp pixel-step geometry that evokes 1990s computer games. Make the monogram visually legible and memorable, with generous negative space and a strong silhouette that survives at GitHub avatar size. Below the emblem, integrate the exact name "THE RETRO REPUBLIC" as an elegant compact stacked wordmark: small THE, large RETRO, large REPUBLIC. Distinctive squared lettering inspired by vintage PC game publishers and arcade title screens, carefully spaced and impeccably spelled. Let the design feel like an enduring game preservation collective, confident and welcoming.
+Style: professional flat vector-like brand design, a restrained retro print palette chosen to suit the concept, solid dark background, crisp clean edges. The symbol is the hero, the typography secondary. All elements comfortably inside a central circle-safe region of the square. Present only the actual finished logo at high resolution, filling the canvas appropriately.
+Avoid: mockups, paper textures, photographs, 3D, gradients, neon glow, fine details, generic gamepad clipart, existing game characters, existing brand logos, slogans, extra text, watermarks, multiple alternatives, presentation sheets.
+
+AVATAR EDIT PROMPT
+Use case: logo-brand. Edit the provided Retro Republic logo into its GitHub organisation avatar variant.
+Preserve exactly the distinctive interlocking pixel-step double-R monogram from the supplied logo: cream upper-left R and red lower-right R, preserving their shapes, relationship, and dark outlines/negative space. Preserve the same near-black navy background and cream/red colours.
+Remove ALL text below the monogram, including THE RETRO REPUBLIC, the two short rules and the bottom red underline. The finished square should contain ONLY the existing double-R symbol, crisply rendered and centered both horizontally and vertically on the solid dark background. Scale the monogram to approximately 70 percent of the canvas width, with generous, equal breathing room. Every part of the symbol must fit safely inside the central circular crop for a GitHub avatar. Clean flat solid colours, sharp logo edges, no texture, no gradient, no additional objects, no new symbols, no text, no mockup. This is the same identity, an icon-only variant.

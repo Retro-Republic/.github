@@ -1,4 +1,8 @@
-# Retro Republic
+<p align="center">
+  <img src="assets/logo.png" alt="The Retro Republic" width="256">
+</p>
+
+<h1 align="center">Retro Republic</h1>
 
 **Faithful open reimplementations of classic games.**
 
